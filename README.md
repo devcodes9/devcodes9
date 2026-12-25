@@ -9,7 +9,7 @@ AI Software Engineer. I like building AI products that solve real problems.
 
 ## What I've built so far...
 
-- [Alawyer](https://alawyer.ai): AI legal research product. As a founding engineer, I took core features from idea to production and led a small team
+- [Alawyer](https://alawyer.ai): AI legal research product. As a founding engineer, I took core features from idea to production, led a small team, and made technical and product decisions. I also managed releases and fixed critical production issues.
 - [agsearch](https://github.com/devcodes9/agsearch): find and resume any past coding agent session, across Claude Code, Codex, Cursor and more (open source)
 - [Works On You](https://worksonyou.com): iPhone app, in public beta, that gives an honest call on your outfit from a photo
 - Core platform features at [Shipmnts](https://github.com/shipmnts) (check out this open source advanced editor I built: [editor-hub](https://github.com/shipmnts/editor-hub))
