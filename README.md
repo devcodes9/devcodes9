@@ -2,7 +2,7 @@
 
 AI Software Engineer. I like building AI products that solve real problems.
 
-[![Website](https://img.shields.io/badge/dev--dalia.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dev-dalia.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjBNMTIgMmExNSAxNSAwIDAgMSAwIDIwYTE1IDE1IDAgMCAxIDAtMjAiLz48L3N2Zz4%3D)](https://dev-dalia.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU1di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYwIDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI5ek01LjM0IDcuNDNjLTEuMTQgMC0yLjA2LS45My0yLjA2LTIuMDYgMC0xLjE0LjkyLTIuMDYgMi4wNi0yLjA2IDEuMTQgMCAyLjA2LjkzIDIuMDYgMi4wNiAwIDEuMTQtLjkzIDIuMDYtMi4wNiAyLjA2em0xLjc4IDEzLjAySDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMyAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NUMyMy4yIDI0IDI0IDIzLjIzIDI0IDIyLjI3VjEuNzNDMjQgLjc3IDIzLjIgMCAyMi4yMiAwaC4wMHoiLz48L3N2Zz4%3D&logoColor=white)](https://www.linkedin.com/in/devdalia)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/devcodes9)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devdalia9@gmail.com)
